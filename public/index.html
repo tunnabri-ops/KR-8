@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KR-8 studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>KR-8</h1>
+  <p>Kernel-style simulations: one kernel per element, launched across typed arrays.</p>
+</header>
+<main>
+  <section class="controls">
+    <label>Kind
+      <select id="kind"></select>
+    </label>
+    <label>Elements <input id="count" type="number" value="900" min="10" max="20000"></label>
+    <label>Steps <input id="steps" type="number" value="300" min="10" max="2000"></label>
+    <label>Seed <input id="seed" type="number" value="42"></label>
+    <button id="run" type="button">Run simulation</button>
+    <p id="desc" class="desc"></p>
+    <pre id="stats" class="stats">Pick a kind and run.</pre>
+  </section>
+  <section class="stage">
+    <canvas id="canvas" width="720" height="720"></canvas>
+    <div class="transport">
+      <button id="play" type="button">Pause</button>
+      <input id="scrub" type="range" min="0" max="0" value="0">
+      <span id="frameLabel">frame 0/0</span>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
