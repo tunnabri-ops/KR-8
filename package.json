@@ -1,0 +1,13 @@
+{
+  "name": "kr8",
+  "version": "1.0.0",
+  "description": "Kernel-style simulations in plain JavaScript: particles, flocking, cloth, waves and heat on typed arrays, with a CLI, web studio and MCP server. Zero dependencies.",
+  "bin": { "kr8": "bin/kr8.js" },
+  "scripts": {
+    "test": "node --test",
+    "serve": "node bin/kr8.js serve",
+    "bench": "node bin/kr8.js bench"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
